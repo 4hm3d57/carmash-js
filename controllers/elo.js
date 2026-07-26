@@ -1,5 +1,6 @@
 const k_factor = 32;
 
+// elo rating
 export function rate_players(rate_a, rate_b, actual_a) {
     // expected score
     const expected_a = 1 / (1 + 10 ** ((rate_b - rate_a) / 400));
